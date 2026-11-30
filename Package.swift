@@ -21,13 +21,13 @@ let package = Package(
         .target(name: "CTKAnalysisMac", path: "Sources/CTKAnalysisMac"),
         .binaryTarget(
             name: "CTKANALYSIS",
-            url: "https://github.com/CTK-DATA-TEAM/cndp-analysis-ios/releases/download/1.0.111/CTKANALYSIS.xcframework.zip",
-            checksum: "65a13e263f1cbbc092277b5a1019d9e78f1a6008610a25d8eefc347ca7ae63c6"
+            url: "https://github.com/CTK-DATA-TEAM/cndp-analysis-ios/releases/download/1.0.112/CTKANALYSIS.xcframework.zip",
+            checksum: "f03371581563a77e1355413fcaec80c87faa0b0c50d1ee41435f7aefceff0a66"
         ),
         .binaryTarget(
             name: "CTKANALYSIS_ObjC",
-            url: "https://github.com/CTK-DATA-TEAM/cndp-analysis-ios/releases/download/1.0.111/CTKANALYSIS_ObjC.xcframework.zip",
-            checksum: "f7627fe9f5a5cb4c0f067e204d87a8b27a6c97463d27763b5f6a9b96ea3324a5"
+            url: "https://github.com/CTK-DATA-TEAM/cndp-analysis-ios/releases/download/1.0.112/CTKANALYSIS_ObjC.xcframework.zip",
+            checksum: "b1ad9b3ec5338dfcf2745f607566f47777e17da1f3e2fc17cf4e52f033b8b431"
         ),
         .binaryTarget(
             name: "OpenCV",

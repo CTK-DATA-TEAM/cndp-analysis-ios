@@ -838,4 +838,50 @@ public final class ReverseHairImageAnalysis: NSObject {
             resultStyle: Int32(resultStyle)
         )
     }
+
+    // MARK: - Hair Thickness HDD
+
+    public func thicknessHDDMeasurement(
+        inputFilePath1: String,
+        outputFilePath1: String,
+        inputFilePath2: String = "",
+        outputFilePath2: String = "",
+        inputFilePath3: String = "",
+        outputFilePath3: String = "",
+        inputFilePath4: String = "",
+        outputFilePath4: String = "",
+        optionalInputFilePath1: String = "",
+        optionalOutputFilePath1: String = "",
+        optionalInputFilePath2: String = "",
+        optionalOutputFilePath2: String = "",
+        optionalInputFilePath3: String = "",
+        optionalOutputFilePath3: String = "",
+        optionalInputFilePath4: String = "",
+        optionalOutputFilePath4: String = "",
+        outputStatisticsFilePath: String,
+        outputJSONFilePath: String,
+        skinGroup: Int
+    ) {
+        imageProCW.cndpHairThicknessHDDMeasurementJSON100(
+            inputFilePath1,
+            inputFilePath2: inputFilePath2,
+            inputFilePath3: inputFilePath3,
+            inputFilePath4: inputFilePath4,
+            optionalInputFilePath1: optionalInputFilePath1,
+            optionalInputFilePath2: optionalInputFilePath2,
+            optionalInputFilePath3: optionalInputFilePath3,
+            optionalInputFilePath4: optionalInputFilePath4,
+            outputFilePath1: outputFilePath1,
+            outputFilePath2: outputFilePath2,
+            outputFilePath3: outputFilePath3,
+            outputFilePath4: outputFilePath4,
+            optionalOutputFilePath1: optionalOutputFilePath1,
+            optionalOutputFilePath2: optionalOutputFilePath2,
+            optionalOutputFilePath3: optionalOutputFilePath3,
+            optionalOutputFilePath4: optionalOutputFilePath4,
+            outputStatisticsFilePath: outputStatisticsFilePath,
+            outputJSONFilePath: outputJSONFilePath,
+            skinGroup: Int32(skinGroup)
+        )
+    }
 }
